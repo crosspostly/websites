@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taberna Santo António — Ресторан</title>
+<meta name="description" content="Taberna Santo António — Ресторан в Porto">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BeautySalon", "name": "Taberna Santo António", "address": {"@type": "PostalAddress", "addressLocality": "Porto", "streetAddress": "Porto"}, "telephone": "Phone 222 055 306 (public in IG bio)", "makesOffer": [{"@type": "Service", "name": "Обед", "offers": {"@type": "Offer", "price": "по запросу", "priceCurrency": "USD"}}, {"@type": "Service", "name": "Ужин", "offers": {"@type": "Offer", "price": "по запросу", "priceCurrency": "USD"}}, {"@type": "Service", "name": "Доставка", "offers": {"@type": "Offer", "price": "по запросу", "priceCurrency": "USD"}}, {"@type": "Service", "name": "Банкеты", "offers": {"@type": "Offer", "price": "по запросу", "priceCurrency": "USD"}}]}</script>
+<style>
+:root{
+  --paper:#faf6f0; --ink:#23191c; --accent:#b0413e; --accent-soft:#ecd9d9; --line:#e6ddd2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Fraunces',Georgia,serif;font-weight:400}
+a{color:inherit;text-decoration:none}
+
+/* --- шапка --- */
+header{position:sticky;top:0;z-index:10;background:rgba(250, 246, 240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{font-family:'Fraunces',Georgia,serif;font-size:22px;letter-spacing:.02em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brand em{font-style:italic;color:var(--accent)}
+.cta-sm{flex:0 0 auto;font-size:13px;font-weight:600;letter-spacing:.04em;padding:10px 18px;background:var(--ink);color:var(--paper);border-radius:100px;white-space:nowrap}
+
+/* --- герой --- */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 48px}
+.hero .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero h1{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:64px;line-height:1.02;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero .sub{font-size:18px;color:#6f5f68;max-width:44ch;margin:22px 0 30px}
+.hero-img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;padding:15px 26px;border-radius:100px;border:1px solid var(--ink)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.ghost{background:transparent;color:var(--ink)}
+
+/* --- лента услуг (подпись) --- */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;overflow:hidden;white-space:nowrap}
+.marquee span{font-family:'Fraunces',Georgia,serif;font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin-right:44px;color:var(--accent)}
+
+/* --- секции --- */
+section{padding:72px 0}
+.sec-head{max-width:560px;margin-bottom:44px}
+.sec-head .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.sec-head h2{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:44px;line-height:1.06;letter-spacing:-.015em}
+.sec-head h2 em{font-style:italic;color:var(--accent)}
+
+/* --- прайс как меню --- */
+.pricelist{border-top:1px solid var(--line)}
+.price-row{display:flex;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.price-row .name{font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:400}
+.price-row .dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-5px)}
+.price-row .cost{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.price-row .desc{font-size:14px;color:#6f5f68;flex-basis:100%;margin-top:-8px}
+
+/* --- галерея --- */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+
+/* --- визит --- */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.visit .cell{border:1px solid var(--line);padding:28px;border-radius:2px}
+.visit h3{font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:400;margin-bottom:14px}
+.visit .line{font-size:15px;margin:8px 0;color:#6f5f68}
+.visit .line b{color:var(--ink);font-weight:600}
+
+/* --- финальный призыв --- */
+.cta-band{background:var(--ink);color:var(--paper);text-align:center;padding:72px 24px}
+.cta-band h2{font-family:'Fraunces',Georgia,serif;font-size:44px;font-weight:400;line-height:1.08;margin-bottom:16px}
+.cta-band h2 em{font-style:italic;color:var(--accent)}
+.cta-band p{color:#6f5f68;margin-bottom:28px}
+.cta-band .btn{border-color:var(--paper);color:var(--paper)}
+.cta-band .btn.primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+
+footer{padding:32px 0;border-top:1px solid var(--line);font-size:13px;color:#6f5f68}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;padding:32px 0 40px}
+  .hero h1{font-size:42px}
+  .gallery{grid-template-columns:1fr}
+  .visit{grid-template-columns:1fr}
+  .sec-head h2,.cta-band h2{font-size:32px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap header-in">
+    <div class="brand">Taberna&amp;nbsp;Santo&amp;nbsp;António</div>
+    <a class="cta-sm" href="https://wa.me/Phone 222 055 306 (public in IG bio)">Забронировать</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Ресторан · Porto</div>
+      <h1>Taberna Santo António — <em>ресторан</em>, которое находят и выбирают</h1>
+      <p class="sub">Ресторан в Porto. Сайт-пример: структура, прайс, запись — осталось вписать ваши данные.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/Phone 222 055 306 (public in IG bio)">Забронировать →</a>
+        <a class="btn ghost" href="#services">Прайс и услуги</a>
+      </div>
+    </div>
+    <img class="hero-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='1000'%3E%3Crect width='800' height='1000' fill='b0413e22'/%3E%3Ctext x='400' y='500' font-family='Georgia' font-size='40' fill='23191c55' text-anchor='middle'%3ETaberna Santo António%3C/text%3E%3C/svg%3E" alt="Taberna Santo António">
+  </div>
+</div>
+
+<div class="marquee"><span>Обед</span> <span>Ужин</span> <span>Доставка</span> <span>Банкеты</span></div>
+
+<section class="wrap" id="services">
+  <div class="sec-head">
+    <div class="eyebrow">Услуги и цены</div>
+    <h2>Всё, что делает Taberna, — <em>в одном меню</em></h2>
+  </div>
+  <div class="pricelist">
+    <div class="price-row"><div class="name">Обед</div><div class="dots"></div><div class="cost">по запросу</div></div><div class="price-row"><div class="name">Ужин</div><div class="dots"></div><div class="cost">по запросу</div></div><div class="price-row"><div class="name">Доставка</div><div class="dots"></div><div class="cost">по запросу</div></div><div class="price-row"><div class="name">Банкеты</div><div class="dots"></div><div class="cost">по запросу</div></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Работы</div>
+    <h2>Делаем так, что <em>стыдно снять</em> становится нечего</h2>
+  </div>
+  <div class="gallery">
+    <p class="muted small">Фото заведения появятся после передачи — владелец загружает их в папку.</p>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Как нас найти</div>
+    <h2>Приходите — <em>и садитесь к мастеру</em></h2>
+  </div>
+  <div class="visit">
+    <div class="cell">
+      <h3>Часы</h3>
+      <div class="line"><b>Пн–Сб:</b> 10:00–20:00</div><div class="line"><b>Вс:</b> выходной</div>
+    </div>
+    <div class="cell">
+      <h3>Контакты</h3>
+      <div class="line"><b>Адрес:</b> Porto</div>
+      <div class="line"><b>Телефон:</b> Phone 222 055 306 (public in IG bio)</div>
+      <div class="line"><b>Запись:</b> Phone 222 055 306 (public in IG bio)</div>
+      <div class="line"><b>Instagram:</b> https://instagram.com/taberna.santo.antonio</div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <h2>Место на <em>сегодня</em> ещё есть</h2>
+    <p>Напишите или позвоните — подберём время и мастера под ваш запрос.</p>
+    <a class="btn primary" href="https://wa.me/Phone 222 055 306 (public in IG bio)">Забронировать →</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Taberna Santo António</span>
+    <span>Porto · Phone 222 055 306 (public in IG bio)</span>
+  </div>
+</footer>
+</body>
+</html>
