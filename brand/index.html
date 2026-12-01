@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jardim das Cerejas — Buffet vegetariano em Lisboa</title>
+<meta name="description" content="Buffet 100% vegetal no Chiado e nas Picoas. Pague uma vez, coma à vontade. Aberto todos os dias.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Jardim das Cerejas",
+  "servesCuisine": ["Vegetarian", "Vegan"],
+  "priceRange": "€€",
+  "telephone": "+351213469308",
+  "acceptsReservations": "True",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lisboa",
+    "addressRegion": "Lisboa",
+    "addressCountry": "PT"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "2208"
+  },
+  "openingHours": ["Mo-Su 12:00-15:00", "Mo-Su 19:00-22:30"],
+  "description": "Buffet vegetariano em Lisboa com duas casas — Chiado e Picoas. Pague uma vez, coma à vontade."
+}
+</script>
+<style>
+  :root{
+    --green:#781e30; --leaf:#904655; --blue:#ba7c3a; --cherry:#6c1b2b;
+    --paper:#f9efe3; --paper-2:#eae1d5; --ink:#1e241f; --ink-soft:#8b8981;
+    --line:rgba(30,36,31,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .serif{font-family:'Fraunces',Georgia,serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  a{color:inherit;text-decoration:none}
+
+  /* azulejo assinatura */
+  .azulejo{height:56px;background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Crect width='56' height='56' fill='%23f6f1e8'/%3E%3Cg fill='none' stroke='%232e5f8a' stroke-width='1.3'%3E%3Ccircle cx='28' cy='28' r='13'/%3E%3Cpath d='M28 15c0 10-5 13-13 13 8 0 13 3 13 13 0-10 5-13 13-13-8 0-13-3-13-13z' fill='%232e5f8a' fill-opacity='.28'/%3E%3C/g%3E%3C/svg%3E") repeat-x;
+    background-size:56px 56px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(246,241,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .h-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .logo{font-family:'Fraunces',serif;font-size:22px;letter-spacing:.01em;white-space:nowrap}
+  .logo em{font-style:italic;color:var(--green)}
+  nav{display:flex;gap:26px;font-size:14px;color:var(--ink-soft)}
+  nav a{transition:color .15s}
+  nav a:hover{color:var(--green)}
+  .cta{font-size:14px;font-weight:600;color:#fff;background:var(--green);padding:11px 20px;border-radius:100px;transition:background .15s}
+  .cta:hover{background:var(--leaf)}
+  .cta.ghost{background:transparent;color:var(--green);border:1px solid var(--green)}
+  .cta.ghost:hover{background:var(--green);color:#fff}
+
+  /* hero */
+  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,36,26,.28) 0%,rgba(23,36,26,.78) 72%)}
+  .hero .in{position:relative;z-index:2;padding:72px 0 88px;width:100%}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#d7e6d9;margin-bottom:18px}
+  .hero h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(38px,6vw,76px);line-height:1.02;max-width:16ch;letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:#e5cbbf}
+  .hero .sub{max-width:44ch;font-size:18px;color:#e9ecdf;margin-top:22px}
+  .hero .cta-row{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+  .stats{display:flex;gap:0;margin-top:48px;border-top:1px solid rgba(255,255,255,.25);padding-top:22px;flex-wrap:wrap}
+  .stat{flex:1;min-width:140px}
+  .stat .n{font-family:'Fraunces',serif;font-size:26px;line-height:1}
+  .stat .l{font-size:12.5px;color:#c8d4c4;margin-top:5px}
+
+  /* sections */
+  section{padding:72px 0}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--cherry);margin-bottom:16px}
+  h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.01em;max-width:22ch}
+  h2 em{font-style:italic;color:var(--green)}
+  .lead{color:var(--ink-soft);max-width:60ch;margin-top:16px;font-size:17px}
+
+  /* buffet de hoje */
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+  .dish{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(30,36,31,.06)}
+  .dish img{width:100%;height:190px;object-fit:cover;display:block}
+  .dish .t{padding:16px 18px 20px}
+  .dish .n{font-family:'Fraunces',serif;font-size:20px}
+  .dish .d{font-size:14px;color:var(--ink-soft);margin-top:5px}
+  .price-banner{margin-top:28px;background:var(--green);color:#fff;border-radius:16px;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .price-banner .big{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,34px);line-height:1}
+  .price-banner .note{font-size:13.5px;color:#cfe0d0;margin-top:6px}
+
+  /* duas casas */
+  .casas{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+  .casa{background:#fff;border-radius:16px;padding:30px;border:1px solid var(--line)}
+  .casa .nm{font-family:'Fraunces',serif;font-size:26px}
+  .casa .addr{color:var(--ink-soft);margin-top:8px;font-size:15px}
+  .casa .h{font-size:14px;margin-top:14px}
+  .casa .h b{font-weight:600}
+  .casa .btn{margin-top:20px;display:inline-block;font-size:14px;font-weight:600;color:var(--green);border-bottom:1px solid var(--green);padding-bottom:2px}
+
+  /* como funciona */
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+  .passo .n{font-family:'Fraunces',serif;font-size:40px;color:var(--cherry)}
+  .passo h3{font-family:'Fraunces',serif;font-weight:400;font-size:21px;margin-top:8px}
+  .passo p{color:var(--ink-soft);font-size:15px;margin-top:8px}
+
+  /* reviews */
+  .reviews{background:var(--green);color:#fff}
+  .reviews h2{color:#fff}
+  .rv{display:flex;gap:32px;margin-top:30px;flex-wrap:wrap}
+  .rv .r{flex:1;min-width:200px}
+  .rv .stars{color:#f2c14e;font-size:20px;letter-spacing:2px}
+  .rv .big{font-family:'Fraunces',serif;font-size:34px;line-height:1;margin-top:8px}
+  .rv .src{color:#cfe0d0;font-size:13.5px;margin-top:4px}
+
+  footer{background:var(--ink);color:#d8dcd2;padding:56px 0}
+  footer .logo{color:#fff}
+  footer .logo em{color:#e5cbbf}
+  footer .cols{display:flex;gap:40px;margin-top:28px;flex-wrap:wrap}
+  footer .c{flex:1;min-width:200px}
+  footer h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#8e9688;margin-bottom:12px}
+  footer a{display:block;font-size:14.5px;margin-bottom:8px;color:#d8dcd2}
+  footer a:hover{color:#fff}
+  footer .legal{margin-top:36px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:12.5px;color:#8e9688}
+
+  @media(max-width:860px){
+    nav{display:none}
+    .menu-grid{grid-template-columns:1fr 1fr}
+    .casas{grid-template-columns:1fr}
+    .passos{grid-template-columns:1fr}
+  }
+  @media(max-width:560px){
+    .menu-grid{grid-template-columns:1fr}
+    .logo{font-size:19px}
+    .hero .sub{font-size:16px}
+    section{padding:52px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap h-in">
+    <a href="#" class="logo">Jardim <em>das Cerejas</em></a>
+    <nav>
+      <a href="#buffet">Buffet</a>
+      <a href="#casas">As casas</a>
+      <a href="#como">Como funciona</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a href="#casas" class="cta">Reservar</a>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="img/0.jpg" alt="Interior do restaurante Jardim das Cerejas">
+  <div class="shade"></div>
+  <div class="in wrap">
+    <div class="eyebrow">Buffet vegetariano · Lisboa</div>
+    <h1>O jardim onde se come <em>à vontade.</em></h1>
+    <p class="sub">Buffet 100% vegetal. Paga uma vez, repete quantas quiser. Duas casas no coração de Lisboa.</p>
+    <div class="cta-row">
+      <a href="#buffet" class="cta">Ver o buffet de hoje</a>
+      <a href="#casas" class="cta ghost">Chiado &amp; Picoas</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">4,6</div><div class="l">Google · 2 208 avaliações</div></div>
+      <div class="stat"><div class="n">4,5</div><div class="l">TripAdvisor</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">casas — Chiado e Picoas</div></div>
+      <div class="stat"><div class="n">100%</div><div class="l">vegetal, todos os dias</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="azulejo" aria-hidden="true"></div>
+
+<section id="buffet">
+  <div class="wrap">
+    <div class="kicker">Buffet de hoje</div>
+    <h2>Tudo fresco,<br><em>tudo à vontade.</em></h2>
+    <p class="lead">A ementa muda todos os dias conforme o mercado. Estes são alguns pratos que saem da cozinha.</p>
+
+    <div class="menu-grid">
+      <div class="dish"><img src="img/3.jpg" alt="Sopa do dia"><div class="t"><div class="n">Sopa do dia</div><div class="d">De legumes da época, servida sempre quente.</div></div></div>
+      <div class="dish"><img src="img/1.jpg" alt="Saladas da horta"><div class="t"><div class="n">Saladas da horta</div><div class="d">Mais de oito variedades, temperadas na hora.</div></div></div>
+      <div class="dish"><img src="img/2.jpg" alt="Lasanha de legumes"><div class="t"><div class="n">Lasanha de legumes</div><div class="d">Camadas de beringela, tomate e béchamel vegetal.</div></div></div>
+      <div class="dish"><img src="img/4.jpg" alt="Pratos quentes do forno"><div class="t"><div class="n">Do forno</div><div class="d">Empadão de seitan, gratinados e pratos do dia.</div></div></div>
+      <div class="dish"><img src="img/5.jpg" alt="Tigelas de grão"><div class="t"><div class="n">Tigelas de grão</div><div class="d">Leguminosas, arroz integral e molhos da casa.</div></div></div>
+      <div class="dish"><img src="img/4.jpg" alt="Sobremesas vegetais"><div class="t"><div class="n">Sobremesa do dia</div><div class="d">Sem ovos nem lacticínios. A cereja no topo.</div></div></div>
+    </div>
+
+    <div class="price-banner">
+      <div>
+        <div class="big">12,50 € almoço · 14,50 € jantar</div>
+        <div class="note">Buffet completo, por pessoa. Bebidas naturais à parte. Preço de referência — confirme na casa.</div>
+      </div>
+      <a href="#casas" class="cta ghost" style="color:#fff;border-color:#fff">Reservar mesa</a>
+    </div>
+  </div>
+</section>
+
+<section id="casas" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="kicker">As casas</div>
+    <h2>Dois jardins,<br><em>uma cozinha.</em></h2>
+    <div class="casas">
+      <div class="casa">
+        <div class="nm">Chiado</div>
+        <div class="addr">Calçada do Sacramento · Lisboa</div>
+        <div class="h"><b>Todos os dias</b> · 12:00–15:00 · 19:00–22:30</div>
+        <a class="btn" href="https://maps.google.com/?q=Jardim+das+Cerejas+Chiado+Lisboa" target="_blank" rel="noopener">Como chegar →</a>
+      </div>
+      <div class="casa">
+        <div class="nm">Picoas</div>
+        <div class="addr">Zona das Picoas · Lisboa</div>
+        <div class="h"><b>Todos os dias</b> · 12:00–15:00 · 19:00–22:30</div>
+        <a class="btn" href="https://maps.google.com/?q=Jardim+das+Cerejas+Picoas+Lisboa" target="_blank" rel="noopener">Como chegar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="kicker">Como funciona</div>
+    <h2>Chega, paga uma vez,<br><em>repete à vontade.</em></h2>
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><h3>Entra e paga</h3><p>Buffet completo ao preço de uma refeição. Sem contar pratos, sem surpresas.</p></div>
+      <div class="passo"><div class="n">2</div><h3>Serve-se</h3><p>Sopas, saladas, quentes, forno e sobremesas — tudo vegetal, tudo fresco.</p></div>
+      <div class="passo"><div class="n">3</div><h3>Repete</h3><p>Volta ao balcão quantas vezes quiser. É um jardim, não uma amostra.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="reviews">
+  <div class="wrap">
+    <div class="kicker" style="color:#e5cbbf">Quem já veio</div>
+    <h2>A casa enche-se<br><em>todos os dias.</em></h2>
+    <div class="rv">
+      <div class="r"><div class="stars">★★★★★</div><div class="big">4,6</div><div class="src">Google · 2 208 avaliações</div></div>
+      <div class="r"><div class="stars">★★★★★</div><div class="big">4,5</div><div class="src">TripAdvisor · 756 avaliações</div></div>
+      <div class="r"><div class="stars">★★★★★</div><div class="big">5 464</div><div class="src">seguidores no Facebook</div></div>
+    </div>
+  </div>
+</div>
+
+<footer id="contactos">
+  <div class="wrap">
+    <div class="logo">Jardim <em>das Cerejas</em></div>
+    <div class="cols">
+      <div class="c">
+        <h4>Contactos</h4>
+        <a href="tel:+351213469308">+351 213 469 308</a>
+        <a href="https://facebook.com/JardimDasCerejas" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="c">
+        <h4>As casas</h4>
+        <a href="#casas">Chiado · Lisboa</a>
+        <a href="#casas">Picoas · Lisboa</a>
+      </div>
+      <div class="c">
+        <h4>Horário</h4>
+        <a>Todos os dias · 12:00–15:00</a>
+        <a>Todos os dias · 19:00–22:30</a>
+      </div>
+    </div>
+    <div class="legal">© 2026 Jardim das Cerejas · Site demonstrativo — ementa e preços de referência, confirme na casa.</div>
+  </div>
+</footer>
+
+</body>
+</html>
