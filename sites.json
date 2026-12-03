@@ -1,0 +1,289 @@
+[
+ {
+  "slug": "lisbon-cafe-portugal",
+  "name": "Cafe Portugal",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-kafeine-lisboa-brunch-specialty-coffee",
+  "name": "Kafeine Lisboa | Brunch & Specialty Coffee",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.4"
+ },
+ {
+  "slug": "lisbon-hygge-kaffe",
+  "name": "Hygge Kaffe",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-heim-cafe-santos",
+  "name": "Heim Cafe Santos",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-brooklyn-lisboa",
+  "name": "Brooklyn Lisboa",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.6"
+ },
+ {
+  "slug": "lisbon-zenith",
+  "name": "Zenith",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.6"
+ },
+ {
+  "slug": "lisbon-quase-caf",
+  "name": "Quase Café",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-liberty-brunch-coffee-wine",
+  "name": "Liberty: brunch, coffee & wine",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.9"
+ },
+ {
+  "slug": "lisbon-augusto-lisboa",
+  "name": "Augusto Lisboa",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-put-it-on-lisbon",
+  "name": "PUT IT ON LISBON",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.9"
+ },
+ {
+  "slug": "lisbon-the-mill",
+  "name": "the mill",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.5"
+ },
+ {
+  "slug": "lisbon-seagull-method-cafe",
+  "name": "Seagull Method cafe",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-f-brica-da-nata-past-is-de-nata",
+  "name": "Fábrica da Nata - Pastéis de Nata",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.6"
+ },
+ {
+  "slug": "lisbon-the-folks-santos-specialty-coffee",
+  "name": "The Folks Santos — Specialty Coffee",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-the-folks-chiado-specialty-coffee",
+  "name": "The Folks Chiado — Specialty Coffee",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-absent-lisbon-offline-caf-third-space",
+  "name": "Absent Lisbon - Offline Café & Third Space",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-seventh-brunch-lisboa",
+  "name": "Seventh Brunch Lisboa",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.6"
+ },
+ {
+  "slug": "lisbon-copenhagen-coffee-lab-baixa",
+  "name": "Copenhagen Coffee Lab - Baixa",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.3"
+ },
+ {
+  "slug": "lisbon-caf-janis",
+  "name": "Café Janis",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.5"
+ },
+ {
+  "slug": "lisbon-breakfast-lovers-miseric-rdia",
+  "name": "Breakfast Lovers Misericórdia",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.9"
+ },
+ {
+  "slug": "lisbon-buna-specialty-coffee",
+  "name": "Buna specialty coffee",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-lou-s-cafe",
+  "name": "Lou's Cafe",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-neighbourhood-cafe-lisbon",
+  "name": "Neighbourhood Cafe Lisbon",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.6"
+ },
+ {
+  "slug": "lisbon-kafeine-lisboa-brunch-specialty-coffee",
+  "name": "Kafeine Lisboa | Brunch & Specialty Coffee",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.4"
+ },
+ {
+  "slug": "lisbon-curva",
+  "name": "Curva",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-dede-s",
+  "name": "Dede's",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-brick-cafe-lisboa",
+  "name": "Brick Cafe Lisboa",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.4"
+ },
+ {
+  "slug": "lisbon-melbourne-elouera",
+  "name": "Melbourne elouera",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-monka-caf",
+  "name": "Monka Café",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-primal-cafe-deli",
+  "name": "Primal Cafe & Deli",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "5.0"
+ },
+ {
+  "slug": "lisbon-pentagon-specialty-coffee-vegetarian-food-natural-wine-affordable-art",
+  "name": "PENTAGON - Specialty coffee / Vegetarian food / Natural wine / Affordable art",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.8"
+ },
+ {
+  "slug": "lisbon-94-specialty-coffee-brand",
+  "name": "94° | SPECIALTY COFFEE BRAND",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.4"
+ },
+ {
+  "slug": "lisbon-brunch-caf",
+  "name": "Brunch Café",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.4"
+ },
+ {
+  "slug": "lisbon-elevada-comida-caf-e-coworking",
+  "name": "Elevada - Comida, Café e Coworking",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.6"
+ },
+ {
+  "slug": "lisbon-the-folks-s-specialty-coffee",
+  "name": "The Folks Sé — Specialty Coffee",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-breakfast-lovers-gra-a",
+  "name": "Breakfast Lovers Graça",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.9"
+ },
+ {
+  "slug": "lisbon-sm-specialty-coffee-shop",
+  "name": "SM Specialty Coffee Shop",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.9"
+ },
+ {
+  "slug": "lisbon-wtf-what-the-focaccia",
+  "name": "WTF | What The Focaccia",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.6"
+ },
+ {
+  "slug": "lisbon-a-brasileira",
+  "name": "A Brasileira",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.2"
+ },
+ {
+  "slug": "lisbon-cotidiano-chiado",
+  "name": "Cotidiano - Chiado",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.7"
+ },
+ {
+  "slug": "lisbon-delirium",
+  "name": "Delirium",
+  "niche": "cafe",
+  "city": "Lisbon",
+  "rating": "4.5"
+ }
+]
