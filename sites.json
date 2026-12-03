@@ -1,289 +1,302 @@
 [
  {
-  "slug": "lisbon-cafe-portugal",
-  "name": "Cafe Portugal",
-  "niche": "cafe",
+  "slug": "lisbon-jardim-das-cerejas",
+  "name": "Jardim das Cerejas",
+  "niche": "restaurant",
   "city": "Lisbon",
-  "rating": "4.8"
+  "country": "Portugal",
+  "rating": "4.6",
+  "reviews": "2228",
+  "photos": 6
  },
  {
-  "slug": "lisbon-kafeine-lisboa-brunch-specialty-coffee",
-  "name": "Kafeine Lisboa | Brunch & Specialty Coffee",
-  "niche": "cafe",
+  "slug": "lisbon-p-o-p-o-queijo-queijo",
+  "name": "Pão Pão Queijo Queijo",
+  "niche": "restaurant",
   "city": "Lisbon",
-  "rating": "4.4"
+  "country": "Portugal",
+  "rating": "4.4",
+  "reviews": "2118",
+  "photos": 6
  },
  {
-  "slug": "lisbon-hygge-kaffe",
-  "name": "Hygge Kaffe",
-  "niche": "cafe",
+  "slug": "lisbon-a-minha-av",
+  "name": "A Minha Avó",
+  "niche": "restaurant",
   "city": "Lisbon",
-  "rating": "4.7"
+  "country": "Portugal",
+  "rating": "4.6",
+  "reviews": "1127",
+  "photos": 6
  },
  {
-  "slug": "lisbon-heim-cafe-santos",
-  "name": "Heim Cafe Santos",
+  "slug": "lisbon-leitaria-acad-mica",
+  "name": "Leitaria Académica",
   "niche": "cafe",
   "city": "Lisbon",
-  "rating": "4.8"
+  "country": "Portugal",
+  "rating": "3.8",
+  "reviews": "278",
+  "photos": 5
  },
  {
-  "slug": "lisbon-brooklyn-lisboa",
-  "name": "Brooklyn Lisboa",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.6"
+  "slug": "porto-tasca-da-badalhoca",
+  "name": "Tasca da Badalhoca",
+  "niche": "restaurant",
+  "city": "Porto",
+  "country": "Portugal",
+  "rating": "4.5",
+  "reviews": "2993",
+  "photos": 6
  },
  {
-  "slug": "lisbon-zenith",
-  "name": "Zenith",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.6"
+  "slug": "porto-taberna-santo-ant-nio",
+  "name": "Taberna Santo António",
+  "niche": "restaurant",
+  "city": "Porto",
+  "country": "Portugal",
+  "rating": "4.5",
+  "reviews": "4665",
+  "photos": 6
  },
  {
-  "slug": "lisbon-quase-caf",
-  "name": "Quase Café",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
+  "slug": "porto-o-buraco",
+  "name": "O Buraco",
+  "niche": "restaurant",
+  "city": "Porto",
+  "country": "Portugal",
+  "rating": "4.4",
+  "reviews": "3506",
+  "photos": 6
  },
  {
-  "slug": "lisbon-liberty-brunch-coffee-wine",
-  "name": "Liberty: brunch, coffee & wine",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.9"
+  "slug": "porto-adega-s-o-nicolau",
+  "name": "Adega São Nicolau",
+  "niche": "restaurant",
+  "city": "Porto",
+  "country": "Portugal",
+  "rating": "4.3",
+  "reviews": "4136",
+  "photos": 6
  },
  {
-  "slug": "lisbon-augusto-lisboa",
-  "name": "Augusto Lisboa",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.8"
+  "slug": "algarve-lagos-restaurante-quintal-do-peixe",
+  "name": "Restaurante Quintal do Peixe",
+  "niche": "restaurant",
+  "city": "Algarve (Lagos)",
+  "country": "Portugal",
+  "rating": "4.3",
+  "reviews": "721",
+  "photos": 6
  },
  {
-  "slug": "lisbon-put-it-on-lisbon",
-  "name": "PUT IT ON LISBON",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.9"
+  "slug": "algarve-tavira-restaurante-casa-sim-o",
+  "name": "Restaurante Casa Simão",
+  "niche": "restaurant",
+  "city": "Algarve (Tavira)",
+  "country": "Portugal",
+  "rating": "4.2",
+  "reviews": "1541",
+  "photos": 6
  },
  {
-  "slug": "lisbon-the-mill",
-  "name": "the mill",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.5"
+  "slug": "barcelona-bodega-la-tinaja",
+  "name": "Bodega La Tinaja",
+  "niche": "restaurant",
+  "city": "Barcelona",
+  "country": "Spain",
+  "rating": "4.6",
+  "reviews": "995",
+  "photos": 6
  },
  {
-  "slug": "lisbon-seagull-method-cafe",
-  "name": "Seagull Method cafe",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.8"
+  "slug": "barcelona-taverna-la-bauxa",
+  "name": "Taverna La Bauxa",
+  "niche": "restaurant",
+  "city": "Barcelona",
+  "country": "Spain",
+  "rating": "4.6",
+  "reviews": "828",
+  "photos": 6
  },
  {
-  "slug": "lisbon-f-brica-da-nata-past-is-de-nata",
-  "name": "Fábrica da Nata - Pastéis de Nata",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.6"
+  "slug": "barcelona-abiss-nia",
+  "name": "Abissínia",
+  "niche": "restaurant",
+  "city": "Barcelona",
+  "country": "Spain",
+  "rating": "4.3",
+  "reviews": "1206",
+  "photos": 6
  },
  {
-  "slug": "lisbon-the-folks-santos-specialty-coffee",
-  "name": "The Folks Santos — Specialty Coffee",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
+  "slug": "barcelona-bodega-ferm-n",
+  "name": "Bodega Fermín",
+  "niche": "restaurant",
+  "city": "Barcelona",
+  "country": "Spain",
+  "rating": "4.4",
+  "reviews": "1821",
+  "photos": 6
  },
  {
-  "slug": "lisbon-the-folks-chiado-specialty-coffee",
-  "name": "The Folks Chiado — Specialty Coffee",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
+  "slug": "valencia-ca-la-mar-cabanyal",
+  "name": "Ca la Mar (Cabanyal)",
+  "niche": "restaurant",
+  "city": "Valencia",
+  "country": "Spain",
+  "rating": "4.2",
+  "reviews": "3654",
+  "photos": 6
  },
  {
-  "slug": "lisbon-absent-lisbon-offline-caf-third-space",
-  "name": "Absent Lisbon - Offline Café & Third Space",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.8"
+  "slug": "valencia-restaurante-espinosa",
+  "name": "Restaurante Espinosa",
+  "niche": "restaurant",
+  "city": "Valencia",
+  "country": "Spain",
+  "rating": "4.4",
+  "reviews": "1247",
+  "photos": 6
  },
  {
-  "slug": "lisbon-seventh-brunch-lisboa",
-  "name": "Seventh Brunch Lisboa",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.6"
+  "slug": "seville-bodega-santa-cruz-las-columnas",
+  "name": "Bodega Santa Cruz Las Columnas",
+  "niche": "restaurant",
+  "city": "Seville",
+  "country": "Spain",
+  "rating": "4.4",
+  "reviews": "16598",
+  "photos": 6
  },
  {
-  "slug": "lisbon-copenhagen-coffee-lab-baixa",
-  "name": "Copenhagen Coffee Lab - Baixa",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.3"
+  "slug": "seville-casa-morales",
+  "name": "Casa Morales",
+  "niche": "restaurant",
+  "city": "Seville",
+  "country": "Spain",
+  "rating": "4.3",
+  "reviews": "7371",
+  "photos": 6
  },
  {
-  "slug": "lisbon-caf-janis",
-  "name": "Café Janis",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.5"
+  "slug": "m-laga-la-tranca",
+  "name": "La Tranca",
+  "niche": "restaurant",
+  "city": "Málaga",
+  "country": "Spain",
+  "rating": "4.7",
+  "reviews": "10750",
+  "photos": 6
  },
  {
-  "slug": "lisbon-breakfast-lovers-miseric-rdia",
-  "name": "Breakfast Lovers Misericórdia",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.9"
+  "slug": "m-laga-marisquer-a-el-cateto",
+  "name": "Marisquería El Cateto",
+  "niche": "restaurant",
+  "city": "Málaga",
+  "country": "Spain",
+  "rating": "4.5",
+  "reviews": "1153",
+  "photos": 6
  },
  {
-  "slug": "lisbon-buna-specialty-coffee",
-  "name": "Buna specialty coffee",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
+  "slug": "rome-hostaria-da-corrado",
+  "name": "Hostaria da Corrado",
+  "niche": "restaurant",
+  "city": "Rome",
+  "country": "Italy",
+  "rating": "4.5",
+  "reviews": "1286",
+  "photos": 6
  },
  {
-  "slug": "lisbon-lou-s-cafe",
-  "name": "Lou's Cafe",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
+  "slug": "florence-trattoria-sergio-gozzi",
+  "name": "Trattoria Sergio Gozzi",
+  "niche": "restaurant",
+  "city": "Florence",
+  "country": "Italy",
+  "rating": "4.7",
+  "reviews": "2169",
+  "photos": 6
  },
  {
-  "slug": "lisbon-neighbourhood-cafe-lisbon",
-  "name": "Neighbourhood Cafe Lisbon",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.6"
+  "slug": "florence-da-nerbone",
+  "name": "Da Nerbone",
+  "niche": "restaurant",
+  "city": "Florence",
+  "country": "Italy",
+  "rating": "4.4",
+  "reviews": "3760",
+  "photos": 6
  },
  {
-  "slug": "lisbon-kafeine-lisboa-brunch-specialty-coffee",
-  "name": "Kafeine Lisboa | Brunch & Specialty Coffee",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.4"
+  "slug": "naples-trattoria-del-sole",
+  "name": "Trattoria del Sole",
+  "niche": "restaurant",
+  "city": "Naples",
+  "country": "Italy",
+  "rating": "4.6",
+  "reviews": "742",
+  "photos": 6
  },
  {
-  "slug": "lisbon-curva",
-  "name": "Curva",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.8"
+  "slug": "naples-a-taverna-d-e-zoccole",
+  "name": "A Taverna d' 'e Zoccole",
+  "niche": "restaurant",
+  "city": "Naples",
+  "country": "Italy",
+  "rating": "4.6",
+  "reviews": "2391",
+  "photos": 6
  },
  {
-  "slug": "lisbon-dede-s",
-  "name": "Dede's",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.8"
+  "slug": "puglia-lecce-trattoria-le-zie-cucina-casareccia",
+  "name": "Trattoria Le Zie – Cucina Casareccia",
+  "niche": "restaurant",
+  "city": "Puglia (Lecce)",
+  "country": "Italy",
+  "rating": "4.4",
+  "reviews": "1634",
+  "photos": 6
  },
  {
-  "slug": "lisbon-brick-cafe-lisboa",
-  "name": "Brick Cafe Lisboa",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.4"
+  "slug": "puglia-polignano-a-mare-affittacamere-luluc",
+  "name": "Affittacamere Luluc",
+  "niche": "hotel",
+  "city": "Puglia (Polignano a Mare)",
+  "country": "Italy",
+  "rating": "4.4",
+  "reviews": "23",
+  "photos": 6
  },
  {
-  "slug": "lisbon-melbourne-elouera",
-  "name": "Melbourne elouera",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
+  "slug": "sicily-palermo-trattoria-ai-cascinari",
+  "name": "Trattoria Ai Cascinari",
+  "niche": "restaurant",
+  "city": "Sicily (Palermo)",
+  "country": "Italy",
+  "rating": "4.6",
+  "reviews": "2661",
+  "photos": 6
  },
  {
-  "slug": "lisbon-monka-caf",
-  "name": "Monka Café",
+  "slug": "sicily-palermo-friggitoria-chiluzzo",
+  "name": "Friggitoria Chiluzzo",
   "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.8"
+  "city": "Sicily (Palermo)",
+  "country": "Italy",
+  "rating": "4.7",
+  "reviews": "1385",
+  "photos": 4
  },
  {
-  "slug": "lisbon-primal-cafe-deli",
-  "name": "Primal Cafe & Deli",
+  "slug": "sicily-siracusa-caseificio-borderi",
+  "name": "Caseificio Borderi",
   "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "5.0"
- },
- {
-  "slug": "lisbon-pentagon-specialty-coffee-vegetarian-food-natural-wine-affordable-art",
-  "name": "PENTAGON - Specialty coffee / Vegetarian food / Natural wine / Affordable art",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.8"
- },
- {
-  "slug": "lisbon-94-specialty-coffee-brand",
-  "name": "94° | SPECIALTY COFFEE BRAND",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.4"
- },
- {
-  "slug": "lisbon-brunch-caf",
-  "name": "Brunch Café",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.4"
- },
- {
-  "slug": "lisbon-elevada-comida-caf-e-coworking",
-  "name": "Elevada - Comida, Café e Coworking",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.6"
- },
- {
-  "slug": "lisbon-the-folks-s-specialty-coffee",
-  "name": "The Folks Sé — Specialty Coffee",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
- },
- {
-  "slug": "lisbon-breakfast-lovers-gra-a",
-  "name": "Breakfast Lovers Graça",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.9"
- },
- {
-  "slug": "lisbon-sm-specialty-coffee-shop",
-  "name": "SM Specialty Coffee Shop",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.9"
- },
- {
-  "slug": "lisbon-wtf-what-the-focaccia",
-  "name": "WTF | What The Focaccia",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.6"
- },
- {
-  "slug": "lisbon-a-brasileira",
-  "name": "A Brasileira",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.2"
- },
- {
-  "slug": "lisbon-cotidiano-chiado",
-  "name": "Cotidiano - Chiado",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.7"
- },
- {
-  "slug": "lisbon-delirium",
-  "name": "Delirium",
-  "niche": "cafe",
-  "city": "Lisbon",
-  "rating": "4.5"
+  "city": "Sicily (Siracusa)",
+  "country": "Italy",
+  "rating": "4.7",
+  "reviews": "6290",
+  "photos": 4
  }
 ]
