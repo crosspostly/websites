@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trattoria del Sole — Ristorante · Naples</title>
+<meta name="description" content="Daily Neapolitan menu, lunch-only hours, phone booking button, IT/EN">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Trattoria del Sole"}</script>
+<style>
+  :root{--green:#2f5d3a; --leaf:#3f7d4e; --blue:#2e5f8a; --cherry:#b23a48; --paper:#f6f1e8; --paper-2:#efe7d9; --ink:#1e241f; --ink-soft:#4a524a; --line:rgba(30,36,31,.14)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .serif{font-family:'Fraunces',Georgia,serif}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  a{color:inherit;text-decoration:none}
+  .azulejo{height:56px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Crect width='56' height='56' fill='%23f6f1e8'/%3E%3Cg fill='none' stroke='%232e5f8a' stroke-width='1.3'%3E%3Ccircle cx='28' cy='28' r='13'/%3E%3Cpath d='M28 15c0 10-5 13-13 13 8 0 13 3 13 13 0-10 5-13 13-13-8 0-13-3-13-13z' fill='%232e5f8a' fill-opacity='.28'/%3E%3C/g%3E%3C/svg%3E") repeat-x;background-size:56px 56px}
+  header{position:sticky;top:0;z-index:20;background:rgba(246,241,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .h-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  .logo{font-family:'Fraunces',serif;font-size:22px;letter-spacing:.01em;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .logo em{font-style:italic;color:var(--green)}
+  nav{display:flex;gap:26px;font-size:14px;color:var(--ink-soft)}
+  nav a{transition:color .15s}
+  nav a:hover{color:var(--green)}
+  .cta{font-size:14px;font-weight:600;color:#fff;background:var(--green);padding:11px 20px;border-radius:100px;transition:background .15s}
+  .cta:hover{background:var(--leaf)}
+  .cta.ghost{background:transparent;color:var(--green);border:1px solid var(--green)}
+  .cta.ghost:hover{background:var(--green);color:#fff}
+  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,36,26,.28) 0%,rgba(23,36,26,.78) 72%)}
+  .hero .in{position:relative;z-index:2;padding:72px 0 88px;width:100%}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#d7e6d9;margin-bottom:18px}
+  .hero h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(38px,6vw,76px);line-height:1.02;max-width:16ch;letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:#e5cbbf}
+  .hero .sub{max-width:44ch;font-size:18px;color:#e9ecdf;margin-top:22px}
+  .hero .cta-row{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+  .stats{display:flex;gap:0;margin-top:48px;border-top:1px solid rgba(255,255,255,.25);padding-top:22px;flex-wrap:wrap}
+  .stat{flex:1;min-width:140px}
+  .stat .n{font-family:'Fraunces',serif;font-size:26px;line-height:1}
+  .stat .l{font-size:12.5px;color:#c8d4c4;margin-top:5px}
+  section{padding:72px 0}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--cherry);margin-bottom:16px}
+  h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.01em;max-width:22ch}
+  h2 em{font-style:italic;color:var(--green)}
+  .lead{color:var(--ink-soft);max-width:60ch;margin-top:16px;font-size:17px}
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+  .dish{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(30,36,31,.06)}
+  .dish img{width:100%;height:190px;object-fit:cover;display:block}
+  .dish .t{padding:16px 18px 20px}
+  .dish .n{font-family:'Fraunces',serif;font-size:20px}
+  .dish .d{font-size:14px;color:var(--ink-soft);margin-top:5px}
+  .price-banner{margin-top:28px;background:var(--green);color:#fff;border-radius:16px;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .price-banner .big{font-family:'Fraunces',serif;font-size:clamp(26px,3vw,34px);line-height:1}
+  .price-banner .note{font-size:13.5px;color:#cfe0d0;margin-top:6px}
+  .casas{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+  .casa{background:#fff;border-radius:16px;padding:30px;border:1px solid var(--line)}
+  .casa .nm{font-family:'Fraunces',serif;font-size:26px}
+  .casa .addr{color:var(--ink-soft);margin-top:8px;font-size:15px}
+  .casa .h{font-size:14px;margin-top:14px}
+  .casa .btn{margin-top:20px;display:inline-block;font-size:14px;font-weight:600;color:var(--green);border-bottom:1px solid var(--green);padding-bottom:2px}
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+  .passo .n{font-family:'Fraunces',serif;font-size:40px;color:var(--cherry)}
+  .passo h3{font-family:'Fraunces',serif;font-weight:400;font-size:21px;margin-top:8px}
+  .passo p{color:var(--ink-soft);font-size:15px;margin-top:8px}
+  .reviews{background:var(--green);color:#fff}
+  .reviews h2{color:#fff}
+  .rv{display:flex;gap:32px;margin-top:30px;flex-wrap:wrap}
+  .rv .r{flex:1;min-width:200px}
+  .rv .stars{color:#f2c14e;font-size:20px;letter-spacing:2px}
+  .rv .big{font-family:'Fraunces',serif;font-size:34px;line-height:1;margin-top:8px}
+  .rv .src{color:#cfe0d0;font-size:13.5px;margin-top:4px}
+  footer{background:var(--ink);color:#d8dcd2;padding:56px 0}
+  footer .logo{color:#fff}
+  footer .logo em{color:#e5cbbf}
+  footer .cols{display:flex;gap:40px;margin-top:28px;flex-wrap:wrap}
+  footer .c{flex:1;min-width:200px}
+  footer h4{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#8e9688;margin-bottom:12px}
+  footer a{display:block;font-size:14.5px;margin-bottom:8px;color:#d8dcd2}
+  footer a:hover{color:#fff}
+  footer .legal{margin-top:36px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:12.5px;color:#8e9688}
+  @media(max-width:860px){nav{display:none}.menu-grid{grid-template-columns:1fr 1fr}.casas{grid-template-columns:1fr}.passos{grid-template-columns:1fr}}
+  @media(max-width:560px){.menu-grid{grid-template-columns:1fr}.logo{font-size:19px}.hero .sub{font-size:16px}section{padding:52px 0}}
+  /* polish — make-interfaces-feel-better */
+  h1,h2{text-wrap:balance}
+  body{text-wrap:pretty}
+  .cta,.btn,button{transition-property:transform,background,color,opacity;transition-duration:.15s}
+  .cta:active,.btn:active,button:active{transform:scale(.96)}
+  .cta,.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap h-in">
+    <a href="#" class="logo">Trattoria del Sole</a>
+    <nav>
+      <a href="#menu">Menù</a>
+      <a href="#casas">Le sedi</a>
+      <a href="#como">Come funziona</a>
+      <a href="#contactos">Contatti</a>
+    </nav>
+    <a href="#casas" class="cta">Prenota</a>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="img/0.jpg" alt="Trattoria del Sole">
+  <div class="shade"></div>
+  <div class="in wrap">
+    <div class="eyebrow">Ristorante · Naples</div>
+    <h1>Cibo che vale<br>il viaggio a <em>Naples.</em></h1>
+    <p class="sub">Daily Neapolitan menu, lunch-only hours, phone booking button, IT/EN</p>
+    <div class="cta-row">
+      <a href="#menu" class="cta">Vedi il menù</a>
+      <a href="#casas" class="cta ghost">Prenota un tavolo</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">1</div><div class="l">sedi</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="azulejo" aria-hidden="true"></div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="kicker">Menù</div>
+    <h2>Il menù.</h2>
+    <p class="lead">Il menù cambia secondo il mercato.</p>
+    <div class="menu-grid">
+      <div class="dish"><img src="img/0.jpg" alt="Piatto della casa"><div class="t"><div class="n">Piatto della casa</div><div class="d"></div></div></div>
+      <div class="dish"><img src="img/1.jpg" alt="Preferito locale"><div class="t"><div class="n">Preferito locale</div><div class="d"></div></div></div>
+      <div class="dish"><img src="img/2.jpg" alt="Speciale del giorno"><div class="t"><div class="n">Speciale del giorno</div><div class="d"></div></div></div>
+      <div class="dish"><img src="img/3.jpg" alt="Dolce"><div class="t"><div class="n">Dolce</div><div class="d"></div></div></div>
+    </div>
+    <div class="price-banner">
+      <div>
+        <div class="big">check in venue</div>
+        <div class="note">Reference price — confirm on site.</div>
+      </div>
+      <a href="#casas" class="cta ghost" style="color:#fff;border-color:#fff">Prenota un tavolo</a>
+    </div>
+  </div>
+</section>
+
+<section id="casas" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="kicker">Le sedi</div>
+    <h2>Dove siamo.</h2>
+    <div class="casas">
+      <div class="casa"><div class="nm">Trattoria del Sole</div><div class="addr">Naples</div><div class="h"><b>Tutti i giorni</b> · check in venue</div><a class="btn" href="https://maps.google.com/?q=Trattoria del Sole Naples" target="_blank" rel="noopener">Come arrivare →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="kicker">Come funziona</div>
+    <h2>Come funziona.</h2>
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><h3>Come in</h3><p></p></div>
+      <div class="passo"><div class="n">2</div><h3>Order</h3><p></p></div>
+      <div class="passo"><div class="n">3</div><h3>Enjoy</h3><p></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="reviews">
+  <div class="wrap">
+    <div class="kicker" style="color:#e5cbbf">Chi è già venuto</div>
+    <h2>Cosa dicono i clienti.</h2>
+    <div class="rv">
+      
+    </div>
+  </div>
+</div>
+
+<footer id="contactos">
+  <div class="wrap">
+    <div class="logo">Trattoria del Sole</div>
+    <div class="cols">
+      <div class="c"><h4>Contatti</h4><a href="tel:081 790 1942">081 790 1942</a><a href="https://www.facebook.com/Trattoriadelsole/" target="_blank" rel="noopener">Facebook</a></div>
+      <div class="c"><h4>Le sedi</h4><a href="#casas">Trattoria del Sole</a></div>
+      <div class="c"><h4>Orari</h4><a>check in venue</a></div>
+    </div>
+    <div class="legal">© 2026 Trattoria del Sole · Sito dimostrativo — menù e prezzi di riferimento, confermare in sede.</div>
+  </div>
+</footer>
+
+</body>
+</html>
